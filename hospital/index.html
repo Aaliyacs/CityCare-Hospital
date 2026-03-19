@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityCare General Hospital | AI-Powered Healthcare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Include FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><i class="fa-solid fa-heart-pulse"></i> City<span>Care</span></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#ai-assistant" class="ai-nav-link"><i class="fa-solid fa-sparkles"></i> AI Triage</a></li>
+                <li><a href="#doctors">Specialists</a></li>
+                <li><a href="#appointment" class="btn-nav">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">Next-Generation Healthcare</span>
+            <h1>Your Health, <br>Our Priority</h1>
+            <p>Experience world-class healthcare combined with cutting-edge Google Gemini AI technology to find the exact care you need instantly.</p>
+            <div class="hero-actions">
+                <a href="#ai-assistant" class="btn btn-primary"><i class="fa-solid fa-wand-magic-sparkles"></i> Try AI Diagnosis</a>
+                <a href="#appointment" class="btn btn-secondary">Schedule Visit</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW GEMINI AI SECTION -->
+    <section id="ai-assistant" class="ai-section">
+        <div class="ai-container">
+            <div class="ai-info">
+                <div class="ai-badge"><img src="https://www.gstatic.com/lamda/images/sparkle_resting_v2_darkmode_2bdb7df2724e450073ede.gif" alt="Gemini Sparkle" width="20" height="20"> Powered by Google Gemini</div>
+                <h2>AI Hospital Recommendation System</h2>
+                <p>Not sure which department you need? Describe your symptoms below, and our Gemini-powered AI assistant will analyze them and recommend the right department and doctor for your specific needs.</p>
+                <ul class="ai-features">
+                    <li><i class="fa-solid fa-bolt"></i> Instant symptom analysis</li>
+                    <li><i class="fa-solid fa-hospital-user"></i> Accurate department matching</li>
+                    <li><i class="fa-solid fa-user-doctor"></i> Personalized doctor recommendations</li>
+                </ul>
+            </div>
+            
+            <div class="ai-card glassmorphism">
+                <div class="chat-header">
+                    <img src="https://www.gstatic.com/lamda/images/sparkle_resting_v2_darkmode_2bdb7df2724e450073ede.gif" alt="Gemini Logo" class="gemini-spin">
+                    <div>
+                        <h3>Gemini Health Assistant</h3>
+                        <span class="status-online">● Online</span>
+                    </div>
+                </div>
+                
+                <div class="chat-body" id="chatHistory">
+                    <div class="message ai-message">
+                        <div class="message-content">
+                            Hello! I am the CityCare AI Medical Assistant. Please describe your symptoms or medical concern in detail, and I'll recommend the optimal department and specialist for you.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="chat-input-area">
+                    <textarea id="symptomInput" placeholder="E.g., I've been experiencing a severe headache and blurred vision for the past two days..." rows="2"></textarea>
+                    <button id="askAiBtn" class="btn-send"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+                <div class="api-key-notice">
+                    <i class="fa-solid fa-circle-info"></i> Edit <code>script.js</code> to add your Gemini API Key for live AI responses.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="doctors" class="doctors-section">
+        <div class="section-header">
+            <h2>Meet Our Specialists</h2>
+            <p class="section-subtitle">World-class expertise customized to your medical requirements.</p>
+        </div>
+        
+        <div class="doctor-grid">
+            <div class="doctor-card">
+                <div class="doc-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=300&h=300" alt="Dr. Aris Thorne">
+                    <div class="doc-overlay"><a href="#appointment" onclick="document.getElementById('service').value='cardiology'">Book</a></div>
+                </div>
+                <div class="doc-info">
+                    <p class="specialty"><i class="fa-solid fa-heart-pulse"></i> Cardiology</p>
+                    <h3>Dr. Aris Thorne</h3>
+                    <p class="bio">15+ years experience in advanced heart surgery and preventive care.</p>
+                </div>
+            </div>
+
+            <div class="doctor-card">
+                <div class="doc-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=300&h=300" alt="Dr. Sarah Jenkins">
+                    <div class="doc-overlay"><a href="#appointment" onclick="document.getElementById('service').value='pediatrics'">Book</a></div>
+                </div>
+                <div class="doc-info">
+                    <p class="specialty"><i class="fa-solid fa-child"></i> Pediatrics</p>
+                    <h3>Dr. Sarah Jenkins</h3>
+                    <p class="bio">Dedicated to providing compassionate care for children of all ages.</p>
+                </div>
+            </div>
+
+            <div class="doctor-card">
+                <div class="doc-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=300&h=300" alt="Dr. Michael Chen">
+                    <div class="doc-overlay"><a href="#appointment" onclick="document.getElementById('service').value='neurology'">Book</a></div>
+                </div>
+                <div class="doc-info">
+                    <p class="specialty"><i class="fa-solid fa-brain"></i> Neurology</p>
+                    <h3>Dr. Michael Chen</h3>
+                    <p class="bio">Specializes in neuro-rehabilitation and complex brain disorders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="appointment">
+        <div class="appointment-container glassmorphism">
+            <div class="appointment-text">
+                <h2>Book Your Appointment</h2>
+                <p>Ready to get started? Fill out the form and our staff will contact you shortly to confirm your visit.</p>
+                <div id="bookingMessage"></div>
+            </div>
+            <form id="hospitalForm">
+                <div class="input-group">
+                    <i class="fa-regular fa-user"></i>
+                    <input type="text" id="name" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-stethoscope"></i>
+                    <select id="service" required>
+                        <option value="" disabled selected>Select Department</option>
+                        <option value="cardiology">Cardiology (Dr. Thorne)</option>
+                        <option value="pediatrics">Pediatrics (Dr. Jenkins)</option>
+                        <option value="neurology">Neurology (Dr. Chen)</option>
+                        <option value="general">General Checkup</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Submit Request <i class="fa-solid fa-arrow-right"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo"><i class="fa-solid fa-heart-pulse"></i> City<span>Care</span></div>
+            <p>&copy; 2024 CityCare General Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Marked library for converting markdown to HTML from Gemini API -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
